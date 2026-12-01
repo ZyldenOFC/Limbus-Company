@@ -5,6 +5,13 @@ import random
 SAVE_FILE = "limbus_save.json"
 ENTRADA_ENCERRADA = False
 
+PASSIVAS_FILE = os.path.join(os.path.dirname(__file__), "limbus_passivas.json")
+try:
+    with open(PASSIVAS_FILE, "r", encoding="utf-8") as arquivo_passivas:
+        PASSIVAS_OFICIAIS = json.load(arquivo_passivas)
+except (FileNotFoundError, json.JSONDecodeError):
+    PASSIVAS_OFICIAIS = {}
+
 PECADORES = [
     "Yi Sang", "Faust", "Don Quixote", "Ryōshū", "Meursault",
     "Hong Lu", "Heathcliff", "Ishmael", "Rodion", "Sinclair",
@@ -162,7 +169,34 @@ def clonar_identidade(modelo):
         (pecador for pecador, modelo_pool in POOL_GACHA if modelo_pool.nome == modelo.nome),
         ""
     )
-    return aplicar_defesa_identidade(identidade)
+    identidade = aplicar_defesa_identidade(identidade)
+    return aplicar_passivas_identidade(identidade)
+
+
+def aplicar_passivas_identidade(identidade):
+    dados = PASSIVAS_OFICIAIS.get(identidade.nome)
+    if not dados:
+        dados = next(
+            (
+                item
+                for nome_wiki, item in PASSIVAS_OFICIAIS.items()
+                if nome_wiki.lower() in identidade.nome.lower()
+                or identidade.nome.lower() in nome_wiki.lower()
+            ),
+            None
+        )
+    if not dados:
+        return identidade
+
+    passivas = dados["passivas"]
+    identidade.passiva_nome = " | ".join(
+        dict.fromkeys(passiva["nome"] for passiva in passivas)
+    )
+    identidade.passiva_desc = "\n\n".join(
+        f"{passiva['nome']}:\n{passiva['descricao']}"
+        for passiva in passivas
+    )
+    return identidade
 
 
 MINI_BOSS_CANTOS = {
@@ -437,6 +471,7 @@ class Jogador:
             for identidade in jogador.identidades:
                 identidade.nivel = max(65, identidade.nivel)
                 identidade.uptie = max(4, identidade.uptie)
+                aplicar_passivas_identidade(identidade)
 
             nomes_equipe = dados.get("equipe", [])
             jogador.equipe = [
@@ -499,6 +534,7 @@ def criar_lcb_base(jogador):
             uptie=1, nivel=40, pecador=pecador
         )
         aplicar_defesa_identidade(identidade)
+        aplicar_passivas_identidade(identidade)
         jogador.identidades.append(identidade)
     jogador.equipe = []
     jogador.identidade_ativa = None
@@ -769,6 +805,9 @@ def mostrar_status(jogador):
         for identidade in jogador.equipe:
             canto = CANTOS_IDENTIDADES.get(identidade.nome, CANTOS_PECADORES.get(jogador.nome, 1))
             print(f"- {identidade.raridade} {identidade.nome} | Canto {canto} | Lv.{identidade.nivel} | HP {identidade.hp_max} | ATK {identidade.atk} | DEF {identidade.defesa}")
+            if identidade.passiva_nome:
+                print(f"  Passivas: {identidade.passiva_nome}")
+                print(f"  {identidade.passiva_desc}")
     else:
         print("Nenhuma equipe selecionada.")
 
@@ -802,6 +841,7 @@ def unlock_todos_ids(jogador):
                                    "Passiva resumida; dados exatos disponíveis na wiki",
                                    uptie=4, nivel=65, pecador=pecador)
             aplicar_defesa_identidade(identidade)
+            aplicar_passivas_identidade(identidade)
             jogador.identidades.append(identidade)
             nomes_existentes.add(nome)
     jogador.equipe = jogador.identidades[:6]
