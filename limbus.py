@@ -316,19 +316,270 @@ POOL_GACHA = [
 ]
 
 VARIANTES_IDS = {
-    "Yi Sang": ["LCB Sinner Yi Sang", "Seven Assoc. South Section 6 Yi Sang", "Molar Office Fixer Yi Sang", "Pequod First Mate Yi Sang", "Blade Lineage Salsu Yi Sang", "Effloresced E.G.O::Spicebush Yi Sang", "W Corp. L3 Cleanup Agent Yi Sang", "Ring Pointillist Student Yi Sang", "Solemn Lament Yi Sang", "Liu Assoc. South Section 3 Yi Sang", "N Corp. E.G.O::Fell Bullet Yi Sang", "Heishou Pack Wu Branch Adept Yi Sang", "House of Spiders Nursefather Yi Sang", "LCE E.G.O::Dimension Shredder Yi Sang"],
-    "Faust": ["LCB Sinner Faust", "W Corp. L2 Cleanup Agent Faust", "Lobotomy Corp. Remnant Faust", "Zwei Assoc. South Section 4 Faust", "Wuthering Heights Butler Faust", "One Who Grips Faust", "Seven Assoc. South Section 4 Faust", "Lobotomy E.G.O::Regret Faust", "Blade Lineage Salsu Faust", "MultiCrack Office Rep Faust", "LCE E.G.O::Ardor Blossom Star Faust", "Heishou Pack Mao Branch Adept Faust", "Shi Assoc. East Section 3 Faust", "Dawn Office Fixer Faust"],
-    "Don Quixote": ["LCB Sinner Don Quixote", "Shi Assoc. South Section 5 Director Don Quixote", "N Corp. Mittelhammer Don Quixote", "Lobotomy E.G.O::Lantern Don Quixote", "Blade Lineage Salsu Don Quixote", "Cinq Assoc. South Section 5 Director Don Quixote", "Middle Little Sister Don Quixote", "T Corp. Class 3 Collection Staff Don Quixote", "Manager of La Manchaland Don Quixote", "Cinq Assoc. East Section 3 Don Quixote", "Heishou Pack Wei Branch Don Quixote", "Wedge Office Fixer Don Quixote"],
-    "Ryōshū": ["LCB Sinner Ryōshū", "Seven Assoc. South Section 6 Ryōshū", "LCCB Assistant Manager Ryōshū", "Liu Assoc. South Section 4 Ryōshū", "District 20 Yurodivy Ryōshū", "Kurokumo Clan Wakashu Ryōshū", "R.B. Chef de Cuisine Ryōshū", "W Corp. L3 Cleanup Agent Ryōshū", "Edgar Family Chief Butler Ryōshū", "Lobotomy E.G.O::Red Eyes & Penitence Ryōshū", "Drifting Blade of Hongyuan Ryōshū", "House of Spiders Blade Ryōshū"],
-    "Meursault": ["LCB Sinner Meursault", "Liu Assoc. South Section 6 Meursault", "Rosespanner Workshop Fixer Meursault", "Middle Little Brother Meursault", "Dead Rabbits Boss Meursault", "W Corp. L2 Cleanup Agent Meursault", "N Corp. Großhammer Meursault", "R Corp. 4th Pack Rhino Meursault", "Dieci Assoc. South Section 4 Director Meursault", "Thumb East Capo IIII Meursault", "Prince of La Manchaland Meursault", "Ring Fauvist Student Meursault"],
-    "Hong Lu": ["LCB Sinner Hong Lu", "Kurokumo Clan Wakashu Hong Lu", "Liu Assoc. South Section 5 Hong Lu", "W Corp. L2 Cleanup Agent Hong Lu", "Hook Office Fixer Hong Lu", "Fanghunt Office Fixer Hong Lu", "Tingtang Gang Gangleader Hong Lu", "K Corp. Class 3 Excision Staff Hong Lu", "Dieci Assoc. South Section 4 Hong Lu", "District 20 Yurodivy Hong Lu", "Lord of Hongyuan Hong Lu", "Cinq Assoc. East Section 3 Hong Lu"],
-    "Heathcliff": ["LCB Sinner Heathcliff", "Shi Assoc. South Section 5 Heathcliff", "N Corp. Kleinhammer Heathcliff", "Seven Assoc. South Section 4 Heathcliff", "R Corp. 4th Pack Rabbit Heathcliff", "Lobotomy E.G.O::Sunshower Heathcliff", "Pequod Harpooneer Heathcliff", "Öufi Assoc. South Section 3 Heathcliff", "Wild Hunt Heathcliff", "Kurokumo Clan Wakashu Heathcliff", "W Corp. L4 Cleanup Agent CCA Heathcliff", "Heishou Pack You Branch Adept Heathcliff", "House of Spiders Thumb Apprentice Heathcliff"],
-    "Ishmael": ["LCB Sinner Ishmael", "Shi Assoc. South Section 5 Ishmael", "LCCB Assistant Manager Ishmael", "Lobotomy E.G.O::Sloshing Ishmael", "Edgar Family Butler Ishmael", "R Corp. 4th Pack Reindeer Ishmael", "Liu Assoc. South Section 4 Ishmael", "Molar Boatworks Fixer Ishmael", "Pequod Captain Ishmael", "Zwei Assoc. West Section 3 Ishmael", "Family Hierarch Candidate Ishmael", "House of Spiders Middle Apprentice Ishmael", "LCD OSIR Team Ishmael"],
-    "Rodion": ["LCB Sinner Rodion", "LCCB Assistant Manager Rodion", "N Corp. Mittelhammer Rodion", "Zwei Assoc. South Section 5 Rodion", "T Corp. Class 2 Collection Staff Rodion", "Kurokumo Clan Wakashu Rodion", "Rosespanner Workshop Rep Rodion", "Dieci Assoc. South Section 4 Rodion", "Devyat Assoc. North Section 3 Rodion", "Princess of La Manchaland Rodion", "Heishou Pack Si Branch Rodion", "R Corp. 4th Pack Reindeer Rodion"],
-    "Sinclair": ["LCB Sinner Sinclair", "Zwei Assoc. South Section 6 Sinclair", "Los Mariachis Jefe Sinclair", "Lobotomy E.G.O::Red Sheet Sinclair", "Molar Boatworks Fixer Sinclair", "Zwei Assoc. West Section 3 Sinclair", "Blade Lineage Salsu Sinclair", "One Who Shall Grip Sinclair", "Cinq Assoc. South Section 4 Director Sinclair", "Dawn Office Fixer Sinclair", "Devyat Assoc. North Section 3 Sinclair", "Middle Little Brother Sinclair", "Thumb East Soldato II Sinclair"],
-    "Outis": ["LCB Sinner Outis", "Blade Lineage Salsu Outis", "G Corp. Head Manager Outis", "Cinq Assoc. South Section 4 Outis", "Ring Pointillist Student Outis", "Seven Assoc. South Section 6 Director Outis", "Molar Office Fixer Outis", "Lobotomy E.G.O::Magic Bullet Outis", "Wuthering Heights Chief Butler Outis", "Barber of La Manchaland Outis", "T Corp. Class 3 VDCU Staff Outis", "House of Spiders Middle Nursefather Outis", "Wedge Office Rep Outis"],
-    "Gregor": ["LCB Sinner Gregor", "Liu Assoc. South Section 6 Gregor", "R.B. Sous-chef Gregor", "Rosespanner Workshop Fixer Gregor", "Kurokumo Clan Captain Gregor", "G Corp. Manager Corporal Gregor", "Zwei Assoc. South Section 4 Gregor", "Twinhook Pirates First Mate Gregor", "Edgar Family Heir Gregor", "Priest of La Manchaland Gregor", "Firefist Office Survivor Gregor", "Night Awls Capitano Gregor", "LCE E.G.O::AEDD Gregor"]
+    "Yi Sang": [
+        "LCB Sinner Yi Sang",
+        "Seven Assoc. South Section 6 Yi Sang",
+        "Molar Office Fixer Yi Sang",
+        "The Pequod First Mate Yi Sang",
+        "Dieci Assoc. South Section 4 Yi Sang",
+        "LCE E.G.O::Lantern Yi Sang",
+        "Blade Lineage Salsu Yi Sang",
+        "Effloresced E.G.O::Spicebush Yi Sang",
+        "W Corp. L3 Cleanup Agent Yi Sang",
+        "The Ring Pointillist Student Yi Sang",
+        "Lobotomy E.G.O::Solemn Lament Yi Sang",
+        "Liu Assoc. South Section 3 Yi Sang",
+        "N Corp. E.G.O::Fell Bullet Yi Sang",
+        "Heishou Pack - Wu Branch Adept Yi Sang",
+        "The House of Spiders: The Index Nursefather Yi Sang",
+        "LCE E.G.O::Dimension Shredder Yi Sang",
+        "Haute Couture::Le Noir B3F Drying Room Yi Sang"
+    ],
+    "Faust": [
+        "LCB Sinner Faust",
+        "W Corp. L2 Cleanup Agent Faust",
+        "Lobotomy Corp. Remnant Faust",
+        "Zwei Assoc. South Section 4 Faust",
+        "Wuthering Heights Butler Faust",
+        "The One Who Grips Faust",
+        "Seven Assoc. South Section 4 Faust",
+        "Lobotomy E.G.O::Regret Faust",
+        "Blade Lineage Salsu Faust",
+        "MultiCrack Office Rep Faust",
+        "LCE E.G.O::Ardor Blossom Star Faust",
+        "Heishou Pack - Mao Branch Adept Faust",
+        "Shi Assoc. East Section 3 Faust",
+        "The Index Proselyte:【Paper Slip】Faust",
+        "The House of Spiders: The Ring Apprentice Faust",
+        "Dawn Office Fixer Faust"
+    ],
+    "Don Quixote": [
+        "LCB Sinner Don Quixote",
+        "Shi Assoc. South Section 5 Director Don Quixote",
+        "N Corp. Mittelhammer Don Quixote",
+        "Lobotomy E.G.O::Lantern Don Quixote",
+        "Blade Lineage Salsu Don Quixote",
+        "W Corp. L3 Cleanup Agent Don Quixote",
+        "Cinq Assoc. South Section 5 Director Don Quixote",
+        "The Middle Little Sister Don Quixote",
+        "T Corp. Class 3 Collection Staff Don Quixote",
+        "The Manager of La Manchaland Don Quixote",
+        "Cinq Assoc. East Section 3 Don Quixote",
+        "Lobotomy E.G.O::In the Name of Love and Hate Don Quixote",
+        "Heishou Pack - Wei Branch Don Quixote",
+        "The Index Proxy - Effloresced E.G.O::Procuration Don Quixote",
+        "Haute Couture::Le Noir Brand Manager Don Quixote",
+        "Wedge Office Fixer Don Quixote"
+    ],
+    "Ryōshū": [
+        "LCB Sinner Ryōshū",
+        "Seven Assoc. South Section 6 Ryōshū",
+        "LCCB Assistant Manager Ryōshū",
+        "Liu Assoc. South Section 4 Ryōshū",
+        "District 20 Yurodivy Ryōshū",
+        "Kurokumo Clan Wakashu Ryōshū",
+        "R.B. Chef de Cuisine Ryōshū",
+        "W Corp. L3 Cleanup Agent Ryōshū",
+        "Edgar Family Chief Butler Ryōshū",
+        "Lobotomy E.G.O::Red Eyes & Penitence Ryōshū",
+        "Heishou Pack - Mao Branch Ryōshū",
+        "N Corp. E.G.O::Contempt, Awe Ryōshū",
+        "Drifting Blade of Hongyuan Ryōshū",
+        "Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū",
+        "Blade of the House of Spiders Ryōshū",
+        "Haute Couture::Le Noir Footwear Hall Ryōshū"
+    ],
+    "Meursault": [
+        "LCB Sinner Meursault",
+        "Liu Assoc. South Section 6 Meursault",
+        "Rosespanner Workshop Fixer Meursault",
+        "The Middle Little Brother Meursault",
+        "Dead Rabbits Boss Meursault",
+        "W Corp. L2 Cleanup Agent Meursault",
+        "N Corp. Großhammer Meursault",
+        "R Corp. 4th Pack Rhino Meursault",
+        "Blade Lineage Mentor Meursault",
+        "Dieci Assoc. South Section 4 Director Meursault",
+        "Cinq Assoc. West Section 3 Meursault",
+        "The Thumb East Capo IIII Meursault",
+        "The Prince of La Manchaland Meursault",
+        "Lobotomy E.G.O::Hornet【Alteration】Meursault",
+        "The Ring Fauvist Student Meursault"
+    ],
+    "Hong Lu": [
+        "LCB Sinner Hong Lu",
+        "Kurokumo Clan Wakashu Hong Lu",
+        "Liu Assoc. South Section 5 Hong Lu",
+        "W Corp. L2 Cleanup Agent Hong Lu",
+        "Hook Office Fixer Hong Lu",
+        "Fanghunt Office Fixer Hong Lu",
+        "Tingtang Gang Gangleader Hong Lu",
+        "K Corp. Class 3 Excision Staff Hong Lu",
+        "Dieci Assoc. South Section 4 Hong Lu",
+        "District 20 Yurodivy Hong Lu",
+        "Full-Stop Office Rep Hong Lu",
+        "R Corp. 4th Pack Reindeer Hong Lu",
+        "The Lord of Hongyuan Hong Lu",
+        "The House of Spiders: The Ring Nursefather Hong Lu",
+        "S Corp. Ch'unokkun Hong Lu",
+        "Cinq Assoc. East Section 3 Hong Lu",
+        "Haute Couture::Le Noir 3F Public Address Room Hong Lu"
+    ],
+    "Heathcliff": [
+        "LCB Sinner Heathcliff",
+        "Shi Assoc. South Section 5 Heathcliff",
+        "N Corp. Kleinhammer Heathcliff",
+        "Seven Assoc. South Section 4 Heathcliff",
+        "MultiCrack Office Fixer Heathcliff",
+        "R Corp. 4th Pack Rabbit Heathcliff",
+        "Lobotomy E.G.O::Sunshower Heathcliff",
+        "The Pequod Harpooneer Heathcliff",
+        "Öufi Assoc. South Section 3 Heathcliff",
+        "Wild Hunt Heathcliff",
+        "Full-Stop Office Fixer Heathcliff",
+        "Kurokumo Clan Wakashu Heathcliff",
+        "W Corp. L4 Cleanup Agent - CCA Heathcliff",
+        "Heishou Pack - You Branch Adept Heathcliff",
+        "The Middle Big Brother Heathcliff",
+        "The House of Spiders: The Thumb Apprentice Heathcliff",
+        "Haute Couture::Le Rouge King of Needleworks Heathcliff"
+    ],
+    "Ishmael": [
+        "LCB Sinner Ishmael",
+        "Shi Assoc. South Section 5 Ishmael",
+        "LCCB Assistant Manager Ishmael",
+        "Lobotomy E.G.O::Sloshing Ishmael",
+        "Edgar Family Butler Ishmael",
+        "R Corp. 4th Pack Reindeer Ishmael",
+        "Liu Assoc. South Section 4 Ishmael",
+        "Molar Boatworks Fixer Ishmael",
+        "The Pequod Captain Ishmael",
+        "Zwei Assoc. West Section 3 Ishmael",
+        "Kurokumo Clan Captain Ishmael",
+        "Family Hierarch Candidate Ishmael",
+        "Jeong's Office Rep Ishmael",
+        "The House of Spiders: The Middle Apprentice Ishmael",
+        "LCD OSIR Team Ishmael",
+        "Haute Couture::Boutique du Rouge Ishmael"
+    ],
+    "Rodion": [
+        "LCB Sinner Rodion",
+        "LCCB Assistant Manager Rodion",
+        "N Corp. Mittelhammer Rodion",
+        "Zwei Assoc. South Section 5 Rodion",
+        "T Corp. Class 2 Collection Staff Rodion",
+        "Kurokumo Clan Wakashu Rodion",
+        "Rosespanner Workshop Rep Rodion",
+        "Dieci Assoc. South Section 4 Rodion",
+        "Liu Assoc. South Section 4 Director Rodion",
+        "Devyat' Assoc. North Section 3 Rodion",
+        "The Princess of La Manchaland Rodion",
+        "Heishou Pack - Si Branch Rodion",
+        "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion",
+        "R Corp. 4th Pack Reindeer Rodion",
+        "The Ring Fauvist Docent Rodion",
+        "The House of Spiders: The Thumb Nursefather Rodion",
+        "Haute Couture::Alteration Shop Rodion"
+    ],
+    "Sinclair": [
+        "LCB Sinner Sinclair",
+        "Zwei Assoc. South Section 6 Sinclair",
+        "Los Mariachis Jefe Sinclair",
+        "Lobotomy E.G.O::Red Sheet Sinclair",
+        "Molar Boatworks Fixer Sinclair",
+        "Zwei Assoc. West Section 3 Sinclair",
+        "Blade Lineage Salsu Sinclair",
+        "The One Who Shall Grip Sinclair",
+        "Cinq Assoc. South Section 4 Director Sinclair",
+        "Dawn Office Fixer Sinclair",
+        "Devyat' Assoc. North Section 3 Sinclair",
+        "The Middle Little Brother Sinclair",
+        "The Thumb East Soldato II Sinclair",
+        "Heishou Pack - You Branch Sinclair",
+        "The House of Spiders: The Pinky Apprentice Sinclair",
+        "Haute Couture::The Crimson God of Le Rouge Sinclair",
+        "Wedge Office Fixer Sinclair"
+    ],
+    "Outis": [
+        "LCB Sinner Outis",
+        "Blade Lineage Salsu Outis",
+        "G Corp. Head Manager Outis",
+        "Cinq Assoc. South Section 4 Outis",
+        "The Ring Pointillist Student Outis",
+        "Seven Assoc. South Section 6 Director Outis",
+        "Molar Office Fixer Outis",
+        "Lobotomy E.G.O::Magic Bullet Outis",
+        "Wuthering Heights Chief Butler Outis",
+        "W Corp. L3 Cleanup Captain Outis",
+        "The Barber of La Manchaland Outis",
+        "Heishou Pack - Mao Branch Outis",
+        "T Corp. Class 3 VDCU Staff Outis",
+        "LCA Udjat Vanguard Team 3 Leader Outis",
+        "The House of Spiders: The Middle Nursefather Outis",
+        "Wedge Office Rep Outis"
+    ],
+    "Gregor": [
+        "LCB Sinner Gregor",
+        "Liu Assoc. South Section 6 Gregor",
+        "R.B. Sous-chef Gregor",
+        "Rosespanner Workshop Fixer Gregor",
+        "Kurokumo Clan Captain Gregor",
+        "G Corp. Manager Corporal Gregor",
+        "Zwei Assoc. South Section 4 Gregor",
+        "Twinhook Pirates First Mate Gregor",
+        "Edgar Family Heir Gregor",
+        "The Priest of La Manchaland Gregor",
+        "Firefist Office Survivor Gregor",
+        "Heishou Pack - Si Branch Gregor",
+        "Night Awls Capitano Gregor",
+        "Lobotomy E.G.O::Lamp Gregor",
+        "LCE E.G.O::AEDD Gregor",
+        "Dawn Office Rep Gregor",
+        "Haute Couture::Le Rouge B2F Skein Nest Gregor"
+    ]
 }
+
+LEGACY_ID_NAME_ALIASES = {
+    "Dieci Association South Section 4": "Dieci Assoc. South Section 4 Yi Sang",
+    "W Corp. L2 Cleanup Agent": "W Corp. L2 Cleanup Agent Faust",
+    "Cinq Association East Section 3": "Cinq Assoc. East Section 3 Don Quixote",
+    "Liu Association South Section 3": "Liu Assoc. South Section 4 Ryōshū",
+    "Dead Rabbits Boss": "Dead Rabbits Boss Meursault",
+    "Kurokumo Clan Wakashu": "Kurokumo Clan Wakashu Hong Lu",
+    "Edgar Family Butler": "Edgar Family Butler Ishmael",
+    "Rosespanner Workshop Fixer": "Rosespanner Workshop Fixer Rodion",
+    "N Corp. Inquisitor": "The One Who Shall Grip Sinclair"
+}
+
+
+def adicionar_variantes_ao_pool_gacha():
+    nomes_existentes = {modelo.nome for _, modelo in POOL_GACHA}
+    for pecador, nomes in VARIANTES_IDS.items():
+        for indice, nome in enumerate(nomes):
+            if nome in nomes_existentes:
+                continue
+            raridade = "000" if indice % 3 == 2 else "00"
+            hp = 72 + (indice % 5) * 4
+            atk = 24 + (indice % 4) * 2
+            defesa = 16 + (indice % 4)
+            identidade = Identidade(
+                nome, raridade, hp, atk, defesa, 3, 8,
+                {"Slash": 1.0, "Pierce": 1.0, "Blunt": 1.0},
+                [
+                    Skill(f"{pecador} - Golpe 1", "Slash", "Wrath", 5, 2, 4, "Poise", 3),
+                    Skill(f"{pecador} - Golpe 2", "Pierce", "Pride", 6, 2, 5, "Rupture", 4)
+                ],
+                "Passiva do ID",
+                "Passiva resumida; dados exatos disponíveis na wiki",
+                pecador=pecador
+            )
+            aplicar_defesa_identidade(identidade)
+            aplicar_passivas_identidade(identidade)
+            POOL_GACHA.append((pecador, identidade))
+            nomes_existentes.add(nome)
+
+
+adicionar_variantes_ao_pool_gacha()
 
 
 class Jogador:
@@ -358,10 +609,10 @@ class Jogador:
 
         print("\nEscolha um Sinner:")
         for numero, pecador in enumerate(PECADORES, 1):
-            quantidade = sum(
-                1 for identidade in self.identidades
+            quantidade = len({
+                identidade.nome for identidade in self.identidades
                 if identidade.pecador == pecador
-            )
+            })
             print(f"{numero}. {pecador} ({quantidade} IDs)")
         print("0. Voltar")
 
@@ -371,10 +622,11 @@ class Jogador:
             return
 
         pecador = PECADORES[escolha_pecador - 1]
-        ids_do_pecador = [
-            identidade for identidade in self.identidades
+        ids_do_pecador = list({
+            identidade.nome: identidade
+            for identidade in self.identidades
             if identidade.pecador == pecador
-        ]
+        }.values())
         if not ids_do_pecador:
             print(f"Você ainda não possui nenhum ID de {pecador}.")
             entrada_segura("Pressione Enter para voltar...")
@@ -394,7 +646,7 @@ class Jogador:
             print("Seleção de ID inválida.")
             return
         identidade_escolhida = ids_do_pecador[escolha_id - 1]
-        if identidade_escolhida in self.equipe:
+        if any(item.nome == identidade_escolhida.nome for item in self.equipe):
             print("Este ID já está na equipe.")
             entrada_segura("Pressione Enter para continuar...")
             return
@@ -474,10 +726,21 @@ class Jogador:
                 aplicar_passivas_identidade(identidade)
 
             nomes_equipe = dados.get("equipe", [])
-            jogador.equipe = [
-                identidade for identidade in jogador.identidades
-                if identidade.nome in nomes_equipe
-            ][:6]
+            jogador.equipe = []
+            nomes_equipe_carregados = set()
+            pecadores_equipe_carregados = set()
+            for identidade in jogador.identidades:
+                if identidade.nome not in nomes_equipe:
+                    continue
+                if identidade.nome in nomes_equipe_carregados:
+                    continue
+                if identidade.pecador in pecadores_equipe_carregados:
+                    continue
+                jogador.equipe.append(identidade)
+                nomes_equipe_carregados.add(identidade.nome)
+                pecadores_equipe_carregados.add(identidade.pecador)
+                if len(jogador.equipe) == 6:
+                    break
             nome_ativa = dados.get("identidade_ativa")
             jogador.identidade_ativa = next(
                 (item for item in jogador.identidades if item.nome == nome_ativa),
@@ -555,19 +818,31 @@ def criar_novo_jogo():
 
 
 def extracao(jogador, quantidade):
-    custo = quantidade * 130
+    nomes_obtidos = {identidade.nome for identidade in jogador.identidades}
+    modelos_disponiveis = [
+        (pecador, modelo)
+        for pecador, modelo in POOL_GACHA
+        if modelo.nome not in nomes_obtidos
+    ]
+    quantidade_extraida = min(quantidade, len(modelos_disponiveis))
+    if quantidade_extraida == 0:
+        print("\nTodos os IDs disponíveis já foram obtidos.")
+        return
+
+    custo = quantidade_extraida * 130
     if jogador.lunacy < custo:
         print("\nLunacy insuficiente.")
         return
     jogador.lunacy -= custo
     print("\nResultados da extração:")
-    for _ in range(quantidade):
-        _, modelo = random.choice(POOL_GACHA)
+    for _, modelo in random.sample(modelos_disponiveis, quantidade_extraida):
         identidade = clonar_identidade(modelo)
         jogador.identidades.append(identidade)
         identidade.nivel = 65
         identidade.uptie = 4
         print(f"- [{identidade.raridade}] {identidade.nome} | Lv.{identidade.nivel} | Uptie {identidade.uptie}")
+    if quantidade_extraida < quantidade:
+        print("\nNão havia mais IDs novos; a extração foi encerrada.")
     jogador.salvar()
 
 
@@ -814,36 +1089,11 @@ def mostrar_status(jogador):
 
 def unlock_todos_ids(jogador):
     jogador.identidades = []
-    nomes_existentes = set()
-
     for _, modelo in POOL_GACHA:
         identidade = clonar_identidade(modelo)
         identidade.nivel = 65
         identidade.uptie = 4
         jogador.identidades.append(identidade)
-        nomes_existentes.add(identidade.nome)
-
-    for pecador, nomes in VARIANTES_IDS.items():
-        for indice, nome in enumerate(nomes):
-            if nome in nomes_existentes:
-                continue
-            raridade = "000" if indice % 3 == 2 else "00"
-            hp = 72 + (indice % 5) * 4
-            atk = 24 + (indice % 4) * 2
-            defesa = 16 + (indice % 4)
-            resistencias = {"Slash": 1.0, "Pierce": 1.0, "Blunt": 1.0}
-            skills = [
-                Skill(f"{pecador} - Golpe 1", "Slash", "Wrath", 5, 2, 4, "Poise", 3),
-                Skill(f"{pecador} - Golpe 2", "Pierce", "Pride", 6, 2, 5, "Rupture", 4)
-            ]
-            identidade = Identidade(nome, raridade, hp, atk, defesa, 3, 8,
-                                   resistencias, skills, "Passiva do ID",
-                                   "Passiva resumida; dados exatos disponíveis na wiki",
-                                   uptie=4, nivel=65, pecador=pecador)
-            aplicar_defesa_identidade(identidade)
-            aplicar_passivas_identidade(identidade)
-            jogador.identidades.append(identidade)
-            nomes_existentes.add(nome)
     jogador.equipe = jogador.identidades[:6]
     jogador.identidade_ativa = jogador.identidades[0]
     jogador.salvar()
